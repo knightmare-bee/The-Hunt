@@ -1,0 +1,29 @@
+# AI models and weights
+models/
+.ollama/
+*.gguf
+*.safetensors
+
+# Experimental configurations
+Modelfile.test
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Personal data
+resumes/
+data/
+
+# Build artifacts
+target/
+node_modules/
+__pycache__/
+
+# IDE and logs
+.vscode/
+.idea/
+*.log
