@@ -76,24 +76,15 @@ paid AI APIs.
 
 
 
-\## Current Architecture
-
-
+## Current Architecture
 
 ```mermaid
-
-flowchart LR
-
-&#x20;   U\[User / API Client] --> O\[Ollama REST API]
-
-&#x20;   O --> H\[Hunter AI Assistant]
-
-&#x20;   H --> Q\[Qwen3 4B]
-
-&#x20;   Q --> G\[NVIDIA GPU]
-
+flowchart TD
+    U["User / API Client"] --> O["Ollama REST API"]
+    O --> H["Hunter AI Assistant"]
+    H --> Q["Qwen3 4B"]
+    Q --> G["NVIDIA GPU"]
 ```
-
 
 
 \## Getting Started
